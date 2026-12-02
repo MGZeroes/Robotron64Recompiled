@@ -1,5 +1,7 @@
 # Robotron 64: Recompiled
 
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/1436-robotron-64/)
+
 A native port of **Robotron 64** (N64, 1998) for Windows, Linux and Android. The game's code is statically recompiled with
 [N64: Recompiled](https://github.com/N64Recomp/N64Recomp), so it runs directly on your system instead of through an emulator.
 
